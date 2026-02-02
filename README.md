@@ -1,95 +1,24 @@
-<!-- Banner / Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F97316,100:22C55E&height=220&section=header&text=Hi%20👋%20I'm%20Aman%20Dhakar&fontSize=45&fontAlignY=35&desc=BTech%20CSE%20%7C%20Data%20Science%20%26%20Big%20Data%20Enthusiast&descAlignY=55&animation=fadeIn" />
-</p>
+# 💫 About Me:
+🛰️ I’m currently working on<br>academic and personal projects in BTech CSE, focusing on data‑driven applications using Python, C++, MongoDB, and Hadoop.<br><br>👯 I’m looking to collaborate on<br>open‑source and academic projects in data science, big data engineering, and backend development that create practical, real‑world impact.<br><br>🤝 I’m looking for help with<br>deepening my understanding of advanced data structures and algorithms, system design fundamentals, and writing clean, production‑ready code.<br><br>🌱 I’m currently learning<br>core BTech CSE subjects such as Operating Systems, DBMS, and Computer Networks, along with big data technologies and modern data‑analysis workflows.<br><br>💬 Ask me about<br>Python, C++, MongoDB, Hadoop, data science fundamentals, BTech CSE topics, and how technology can be applied to domains like crypto trading and dairy business analytics.<br><br>⚡ Fun fact<br>I enjoy translating classroom concepts from BTech CSE into real‑world experiments—whether it’s testing trading ideas on crypto markets or modeling costs in the dairy industry.
 
-<!-- Typing Animation -->
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=900&color=22C55E&center=true&vCenter=true&width=700&lines=BTech+CSE+Student+from+India;Data+Science+%26+Big+Data+Enthusiast;Python+%7C+C%2B%2B+%7C+Hadoop+%7C+MongoDB;Crypto+Trader+%26+Dairy+Business+Learner;Always+learning+new+tech+🚀" alt="Typing SVG" />
-  </a>
-</p>
 
-<!-- Quick Intro -->
-<h3 align="center">👨‍💻 About Me</h3>
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/amt__aman_05) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Aman Dhakad) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dhakadaman109@gmail.com) 
 
-<p align="center">
-  🎓 BTech CSE student passionate about <b>data science</b>, big data, and backend development.<br>
-  🧠 Exploring Hadoop, MongoDB, and scalable data systems.<br>
-  📈 Interested in crypto markets and dairy business analytics.<br>
-  💡 I love building projects that connect tech with real-world business use cases.
-</p>
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=amandhakar123&theme=dracula&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=amandhakar123&theme=dracula&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=amandhakar123&theme=dracula&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=amandhakar123&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
+
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=amandhakar123&limit=5&theme=monokai&combine_all_yearly_contributions=true)
 
 ---
+[![](https://visitcount.itsvg.in/api?id=amandhakar123&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🚀 Tech Stack
-
-<p align="center">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <br/>
-  <!-- Big Data / DB -->
-  <img src="https://img.shields.io/badge/Hadoop-FF6F00?style=for-the-badge&logo=apachehadoop&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Big%20Data-1D4ED8?style=for-the-badge&logo=databricks&logoColor=white" />
-  <br/>
-  <!-- Tools -->
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FCC624" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-</p>
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amandhakar123&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amandhakar123&theme=radical&hide_border=true" alt="GitHub Streak" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amandhakar123&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="160"/>
-</p>
-
----
-
-## 🧩 Featured Projects
-
-- 🔹 **Big Data Pipeline with Hadoop & HDFS**  
-  End-to-end data pipeline for processing large datasets, including ingestion, transformation, and analytics dashboards.  
-
-- 🔹 **MongoDB-Based Analytics for Dairy Business**  
-  Schema design and queries for cost analysis, pricing, and margin optimization for dairy products.  
-
-- 🔹 **Crypto Trading Strategy Backtester (Python)**  
-  Backtests simple trading strategies using historical crypto data with visualization and basic risk metrics.  
-
-➡️ Check out my pinned repositories for source code and details.
-
----
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/aman-dhakad-5413b236a">
-    <img src="https://img.shields.io/badge/LinkedIn-Aman%20Dhakar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:dhakadaman109@gmail.com">
-    <img src="https://img.shields.io/badge/Email-dhakadaman109%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=amandhakar123&label=Profile%20Views&color=22C55E&style=flat-square" alt="Profile views" />
-</p>
-
-<!-- Optional: Snake animation for contributions (requires separate setup in your repo) -->
-<!--
-![snake gif](https://github.com/amandhakar123/amandhakar123/blob/output/github-contribution-grid-snake.svg)
--->
-# aka21
-Hello sir Aman Dhakar this side
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
