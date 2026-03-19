@@ -19,6 +19,6 @@
 ![](https://github-contributor-stats.vercel.app/api?username=amandhakar123&limit=5&theme=monokai&combine_all_yearly_contributions=true)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=amandhakar123&icon=0&color=0)](https://visitcount.itsvg.in)
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
